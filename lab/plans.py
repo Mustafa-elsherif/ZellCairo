@@ -9,7 +9,7 @@ def plans(d):
         for i, period in enumerate(["midday", "morning", "evening", "routes"]):
             w = d[period].to_numpy(float)
             idx = greedy(edges, w, 50)
-            naive = np.argsort(-w)
+            naive = np.lexsort((d.stop_id.to_numpy(), -w))
             for k, count in enumerate([20, 5, 10, 30, 50]):
                 sites = idx[:count]
                 a, num = coverage(edges, w, sites)

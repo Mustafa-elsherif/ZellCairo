@@ -5,7 +5,7 @@ def greedy(edges, w, k):
     residual = w.copy()
     chosen = []
     for step in range(k):
-        benefit = edges @ residual
+        benefit = np.round(edges @ residual, 6)
         benefit[chosen] = -1
         site = int(benefit.argmax())
         chosen.append(site)
