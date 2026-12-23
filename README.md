@@ -1,3 +1,30 @@
 # ظِلّ · ZellCairo
 
 Budgeted shade coverage for Greater Cairo public transport stops using the Transport for Cairo GTFS feed.
+
+**[Open the Arabic dashboard](https://mustafa-elsherif.github.io/ZellCairo/)** · [Methods](docs/METHOD.md) · [Data provenance](docs/DATA.md) · [Reproduction](docs/RUNBOOK.md) · [Releases](https://github.com/Mustafa-elsherif/ZellCairo/releases)
+
+أنهي محطات تستفيد من مظلات جديدة؟ جرّب ميزانية للمظلات وقارن اختيار محطات متباعدة بترتيب المحطات حسب كثافة الخدمة. التغطية بتتحسب مرة واحدة لكل محطة.
+
+![Arabic planning dashboard](docs/images/live.png)
+
+## Default scenario
+
+At 250 metres the first 20 sites cover 131 stops and 10.86% of the midday service proxy. Selecting the 20 highest individual weights covers 6.69%. These are schedule weights, not passenger counts.
+
+الوزن تقدير لانطلاقات الرحلات المارة بالمحطة حسب وقت بداية الرحلة، أو عدد الخطوط. الدائرة تقريب هندسي ولا تثبت مسار المشي أو أعداد الركاب أو احتياج الظل.
+
+## Explore the evidence
+
+- [Audit the source](notebooks/01-source.ipynb) and inspect [the data checks](results/audit.json).
+- [Run the model comparison](notebooks/02-models.ipynb) and examine [full diagnostics](results/models.json).
+- [Replay the decisions](notebooks/03-planning.ipynb) across [all 60 scenarios](results/scenarios.json). Change a control, share the URL or filter and download a CSV.
+- [Read the optimizer](lab/design.py) and [its regression tests](tests/test_design.py).
+
+## Quick start
+
+    python -m http.server 8000 --bind 127.0.0.1 --directory web
+
+Visit http://127.0.0.1:8000/. The interface runs on static files. The analysis uses Python, NumPy, pandas, SciPy and scikit-learn. [Rebuild everything](docs/RUNBOOK.md) to change the assumptions.
+
+Independent research prototype by [Mustafa ElSherif](https://github.com/Mustafa-elsherif). No institutional endorsement. [MIT](LICENSE) for original software. See [data terms](docs/DATA.md) for source material.
