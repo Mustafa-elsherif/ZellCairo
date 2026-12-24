@@ -1,5 +1,4 @@
 import {el,get,fmt} from './dom.mjs'
-import {illustrate} from './art.mjs'
 import {decode} from './state.mjs'
 import {table} from './table.mjs'
 import {plot} from './chart.mjs'
@@ -7,7 +6,6 @@ import {map} from './map.mjs'
 async function start(){
  const [m,bundle]=await Promise.all(['config','plans'].map(async key=>(await fetch(key+'.json')).json()))
  for(const key of ['ink','accent'])document.documentElement.style.setProperty('--'+key,m[key])
- illustrate(get('art'))
  for(const key of ['intro','source','chart','method'])get(key).textContent=m[key]
  document.querySelector('h1').textContent=m.heading
  get('modelTitle').textContent=m.model
@@ -24,7 +22,7 @@ async function start(){
  const section=el('section'),network=el('div')
  network.id='network'
  section.append(el('h2','المظلات المقترحة وسط شبكة المحطات · الشمال لأعلى'),network)
- get('note').after(section)
+ get('sites').append(section)
  function show(){
    const indices=decode(location.hash,m.controls),key=indices.join('-')
    selects.forEach((s,i)=>s.selectedIndex=indices[i])

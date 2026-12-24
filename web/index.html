@@ -5,15 +5,12 @@
 <title>ظِلّ | مواصلات القاهرة الكبرى</title>
 <link rel="stylesheet" href="app.css"><script type="module" src="app.mjs"></script></head>
 <body>
-<header><nav><strong>ظِلّ</strong><span>مواصلات القاهرة الكبرى</span><a href="#model">النماذج</a><a href="https://github.com/Mustafa-elsherif/ZellCairo">GitHub ↗</a></nav>
-<div class="hero"><div><small id="source"></small><h1></h1><p id="intro"></p></div><svg viewBox="0 0 310 150" aria-hidden="true" id="art"></svg></div></header>
-<main>
-<section id="controls"><div id="filters"></div><button id="reset">إعادة ضبط</button></section>
-<div id="cards" aria-live="polite"></div>
-<div class="grid"><section><h2 id="chart"></h2><div id="legend"></div><div id="graph"></div></section>
+<nav><strong>ظِلّ</strong><span>مواصلات القاهرة الكبرى</span><a href="https://github.com/Mustafa-elsherif/ZellCairo">GitHub ↗</a></nav>
+<main><section class="spread"><div><div><small id="source"></small><h1></h1><p id="intro"></p></div><section id="controls"><div id="filters"></div><button id="reset">إعادة ضبط</button></section>
+</div><div id="sites"></div></section><div id="cards" aria-live="polite"></div>
+<p role="status" id="note">تحميل البيانات…</p><div class="split"><figure><img src="bus.jpg" alt="أتوبيس نقل عام في القاهرة"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Public_Bus,_Cairo_02.JPG">Faris knight</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · اقتصاص للعرض</figcaption></figure><div class="pair"><section><h2 id="chart"></h2><div id="legend"></div><div id="graph"></div></section>
 <section id="model"><small>مختبر البيانات</small><h2 id="modelTitle"></h2><div id="metrics"></div><p id="method"></p></section></div>
-<p role="status" id="note">تحميل البيانات…</p>
-<section><div class="tools"><h2>تفاصيل السيناريو</h2><input id="search" type="search" aria-label="بحث في الجدول" placeholder="بحث في الجدول"><button id="export">تنزيل CSV ↓</button></div>
+</div><section><div class="tools"><h2>تفاصيل السيناريو</h2><input id="search" type="search" aria-label="بحث في الجدول" placeholder="بحث في الجدول"><button id="export">تنزيل CSV ↓</button></div>
 <div class="scroll"><table><thead></thead><tbody></tbody></table></div><div class="tools"><button id="prev">السابق</button><span id="page"></span><button id="next">التالي</button></div></section>
 <footer>Mustafa ElSherif · ZellCairo <a href="https://github.com/Mustafa-elsherif/ZellCairo/blob/main/data/sources.json">مصادر البيانات ↗</a></footer>
 </main></body></html>

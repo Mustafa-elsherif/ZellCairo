@@ -1,5 +1,9 @@
 # ظِلّ · ZellCairo
 
+**[Locate suggested shade stops on the Greater Cairo network](https://mustafa-elsherif.github.io/ZellCairo/)** · Change a scenario, inspect the paired values and export the matching records.
+
+Photo for context only · <a href="https://commons.wikimedia.org/wiki/File:Public_Bus,_Cairo_02.JPG">Faris knight</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · اقتصاص للعرض. The figures below use the documented data and scenario assumptions.
+
 Budgeted shade coverage for Greater Cairo public transport stops using the Transport for Cairo GTFS feed.
 
 **[Open the Arabic dashboard](https://mustafa-elsherif.github.io/ZellCairo/)** · [Methods](docs/METHOD.md) · [Data provenance](docs/DATA.md) · [Reproduction](docs/RUNBOOK.md) · [Releases](https://github.com/Mustafa-elsherif/ZellCairo/releases)
