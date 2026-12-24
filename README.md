@@ -1,5 +1,9 @@
 # ظِلّ · ZellCairo
 
+[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/ZellCairo/) · [English dashboard](https://mustafa-elsherif.github.io/ZellCairo/?lang=en)
+
+المنصة بتفتح بالعربي. تقدر تغيّر اللغة من غير ما تفقد السيناريو أو ترتيب الجدول أو بحثك. ابحث باسم المحطة أو المنطقة بأي من اللغتين. ملف CSV بيتنزّل بلغة العرض.
+
 **[Locate suggested shade stops on the Greater Cairo network](https://mustafa-elsherif.github.io/ZellCairo/)** · Change a scenario, inspect the paired values and export the matching records.
 
 Photo for context only · <a href="https://commons.wikimedia.org/wiki/File:Public_Bus,_Cairo_02.JPG">Faris knight</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · اقتصاص للعرض. The figures below use the documented data and scenario assumptions.
