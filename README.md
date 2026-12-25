@@ -22,6 +22,12 @@ At 250 metres the first 20 sites cover 131 stops and 10.86% of the midday servic
 
 الوزن تقدير لانطلاقات الرحلات المارة بالمحطة حسب وقت بداية الرحلة، أو عدد الخطوط. الدائرة تقريب هندسي ولا تثبت مسار المشي أو أعداد الركاب أو احتياج الظل.
 
+## How it works
+
+![How it works. Transit feed: Stops and trips of Greater Cairo. Weight: How many midday services pass a stop. Circles: Each shade covers stops within 250 metres. Budget: The next site is the one that adds the most. 60 scenarios: Radius, hours and number of sites.](docs/diagrams/how-it-works.webp)
+
+![Twenty shades, placed two ways. Share of the midday service that is covered.](docs/diagrams/results.webp)
+
 ## Explore the evidence
 
 - [Audit the source](notebooks/01-source.ipynb) and inspect [the data checks](results/audit.json).
